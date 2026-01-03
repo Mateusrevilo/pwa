@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#666565">
+    <meta name="description" content="Diário de Bordo - Registre suas anotações">
+    
+    <!-- Manifest PWA -->
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Ícones para PWA -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/icons/icon-512x512.png">
+    <link rel="apple-touch-icon" href="/icons/icon-192x192.png">
+    
+    <link rel="stylesheet" href="/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Varela&display=swap"
+        rel="stylesheet">
+    <title>Diario de Bordo</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Diario de Bordo</h1>
+    </header>
+    <main class="container">
+        <section class="container-form">
+            <h2>Registro</h2>
+            <form class="form">
+                <label for="title">Titulo:</label>
+                <input type="text" id="title" name="title" placeholder="Titulo" required>
+                <label for="description">Descrição:</label>
+                <input type="text" id="description" name="description" placeholder="Descrição" required>
+                <label for="date">Data:</label>
+                <input type="date" name="data" id="date" required>
+                <label for="anotacao">Anotação:</label>
+                <textarea name="anotação" id="anotacao" placeholder="Anotações" required></textarea>
+                <button type="submit" class="btn" id="enviar">Enviar</button>
+            </form>
+
+            <ul id="listas"></ul>
+            
+            <!-- Botão de instalação (será mostrado via JavaScript) -->
+            <button id="installBtn" class="btn-install" style="display: none;">
+                📱 Instalar App
+            </button>
+
+        </section>
+    </main>
+    <script src="/script.js"></script>
+</body>
+
+</html>
