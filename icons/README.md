@@ -27,3 +27,4 @@ Esta pasta deve conter os seguintes arquivos de ícone:
 - Sem os ícones, o app não poderá ser instalado
 - Certifique-se de que os arquivos estão na pasta `/icons` na raiz do projeto
 
+

@@ -396,3 +396,4 @@ Desenvolvido como projeto de PWA (Progressive Web App).
 **Versão**: 1.0.0  
 **Última atualização**: Janeiro 2025
 
+
