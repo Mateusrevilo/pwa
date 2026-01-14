@@ -5,8 +5,8 @@ const urlsToCache = [
   './estilo.css',
   './script.js',
   './manifest.json',
-  './icons/icon-192x192.png',
-  './icons/icon-512x512.png'
+  './icons/caderno-192x192.png',
+  './icons/caderno-512x512.png'
 ];
 
 // Instalação do Service Worker
@@ -15,7 +15,15 @@ self.addEventListener('install', (event) => {
     caches.open(CACHE_NAME)
       .then((cache) => {
         console.log('Cache aberto');
-        return cache.addAll(urlsToCache);
+        // Adicionar recursos um por um para evitar falha total se algum não existir
+        return Promise.allSettled(
+          urlsToCache.map(url => 
+            cache.add(url).catch(err => {
+              console.warn(`Não foi possível fazer cache de ${url}:`, err);
+              return null;
+            })
+          )
+        );
       })
       .catch((error) => {
         console.log('Erro ao adicionar ao cache:', error);

@@ -1,0 +1,11 @@
+{
+  "name": "diario-bordo-pwa",
+  "version": "1.0.0",
+  "description": "Diário de Bordo PWA",
+  "scripts": {
+    "gerar-icones": "node gerar-icones.js"
+  },
+  "devDependencies": {
+    "canvas": "^2.11.2"
+  }
+}
